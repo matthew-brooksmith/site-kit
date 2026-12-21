@@ -14,6 +14,7 @@ GitHub Pages. The only thing a site needs installed is Python 3.
 | `kit/build.py` – assembles `_site/` from `site.conf` | `site.conf` – what to publish |
 | `kit/fetch-fonts.py` – self-hosts Google Fonts | `index.html`, `style.css`, scripts |
 | `kit/sync.sh` – pulls the latest kit into a site | images, products, fonts |
+| `kit/hcaptcha.js` – spam check for Web3Forms forms (opt-in) | |
 | `kit/VERSION` | `_headers`, `README.md` |
 | `.github/workflows/deploy.yml` – build, strip photo metadata, publish | |
 | `.github/dependabot.yml`, `.gitignore` | |
@@ -72,6 +73,13 @@ bash kit/sync.sh && git diff     # review, preview, commit
 1. Make a new repo and copy `kit/`, `.github/` and `.gitignore` from here.
 2. Write `site.conf`, `index.html` and `style.css`.
 3. Turn on Pages with Source "GitHub Actions", and push.
+
+## Spam protection on forms
+
+Sites whose forms post to Web3Forms can add hCaptcha, which Web3Forms checks
+for free. Publish `kit/hcaptcha.js` (add it to `files` in site.conf), load it
+before the site's own script, and follow the notes at the top of the file:
+one setting in the Web3Forms dashboard and a few hosts in the page's CSP.
 
 ## Security defaults every site follows
 
