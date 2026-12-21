@@ -14,7 +14,7 @@ GitHub Pages. The only thing a site needs installed is Python 3.
 | `kit/build.py` – assembles `_site/` from `site.conf` | `site.conf` – what to publish |
 | `kit/fetch-fonts.py` – self-hosts Google Fonts | `index.html`, `style.css`, scripts |
 | `kit/sync.sh` – pulls the latest kit into a site | images, products, fonts |
-| `kit/hcaptcha.js` – spam check for Web3Forms forms (opt-in) | |
+| `kit/hcaptcha.js` – invisible spam check for Web3Forms forms (opt-in) | |
 | `kit/VERSION` | `_headers`, `README.md` |
 | `.github/workflows/deploy.yml` – build, strip photo metadata, publish | |
 | `.github/dependabot.yml`, `.gitignore` | |
