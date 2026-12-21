@@ -1,0 +1,5 @@
+# Copy to site.conf in a new site. See README.md.
+[publish]
+files = index.html style.css
+dirs  =
+optional = _headers
